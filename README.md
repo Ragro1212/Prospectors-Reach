@@ -1,1 +1,1 @@
-# mining-game
+Projekt gry prezentowany jako praca inżynierska. Gra polega na optymalnym przekopywaniu się przez ziemię, zbieraniu wartościowych złóż, modernizacji swojego sprzętu oraz rozbudowie infrastruktury we wnętrzu kopalni.
